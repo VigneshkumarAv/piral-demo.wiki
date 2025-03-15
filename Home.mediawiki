@@ -1,0 +1,9 @@
+Welcome to the piral-demo wiki!
+![MainPage](https://github.com/user-attachments/assets/d63ea3df-a751-4f81-a7d5-0b118322c500)
+![Carousel](https://github.com/user-attachments/assets/a95fbecf-1cc2-42d3-ab2c-67d48641b923)
+![Mario](https://github.com/user-attachments/assets/00cc6be0-8906-47c2-bcb3-c9e21fc90ae7)
+![ApiData](https://github.com/user-attachments/assets/64ebfd25-888c-48a1-ae77-8670188dfb86)
+![MovieTrailer](https://github.com/user-attachments/assets/54debf74-5add-4f6f-9b92-fce0d237451d)
+![Calendar](https://github.com/user-attachments/assets/dc892422-d1b9-45e3-86bf-91fe43d99084)
+
+
